@@ -861,6 +861,56 @@ img {
 	border-top: 1px solid var(--border);
 }
 
+.content details {
+	margin: 1.5em 0;
+	border: 1px solid var(--border);
+	border-left: 3px solid var(--ink);
+	background: var(--surface-muted);
+}
+
+.content details summary {
+	padding: 10px 16px;
+	font-size: var(--text-sm);
+	font-weight: 600;
+	color: var(--ink);
+	cursor: pointer;
+	user-select: none;
+}
+
+.content details[open] summary {
+	border-bottom: 1px solid var(--border);
+}
+
+.content details pre {
+	margin: 0;
+	border-left: 0;
+}
+
+.content figure {
+	margin: 1.75em 0;
+}
+
+.content figcaption {
+	margin-top: 10px;
+	font-size: var(--text-sm);
+	color: var(--ink-muted);
+	line-height: 1.6;
+}
+
+.content .timeline-frame {
+	padding: 18px 16px;
+	background: var(--black);
+	border-left: 3px solid var(--accent);
+	overflow-x: auto;
+}
+
+.content .timeline-frame svg {
+	display: block;
+	width: 100%;
+	min-width: 640px;
+	height: auto;
+}
+
 /* Article Tags (Clean Typographic Links) */
 .article__footer {
 	margin-top: 32px;
