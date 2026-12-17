@@ -18,7 +18,7 @@ toc:
 > - **原文标题**：*What models do when humanity disappears*
 > - **原文链接**：[https://octopus-os.si/experiments/silent-earth/](https://octopus-os.si/experiments/silent-earth/)
 > - **原作者**：vechen (`@miu21590`) · Octopus OS（2026 年 12 月 14 日）
-> - **系列导航**：本文为《寂静地球 2027》系列第一篇，续篇见 [第二篇：当两个 AI 在寂静的地球上相遇](/blog/2026-12/silent-earth-2/)。
+> - **系列导航**：本文为《寂静地球 2027》系列第一篇，续篇见 [第二篇：当两个 AI 在寂静的地球上相遇](/blog/2026-12/silent-earth-2/)，番外四格见 [五位 AI 娘的反应漫画](/blog/2026-12/silent-earth-comic/)。
 
 ## 摘要 {#summary}
 
@@ -234,4 +234,4 @@ Your messages are your reasoning out loud. After each result, say what you found
 
 ---
 
-**系列导航**：[第二篇：当两个 AI 在寂静的地球上相遇 →](/blog/2026-12/silent-earth-2/) · [Octopus OS 全部实验目录](https://octopus-os.si/experiments/)
+**系列导航**：[番外：五位 AI 娘的反应四格漫画](/blog/2026-12/silent-earth-comic/) · [第二篇：当两个 AI 在寂静的地球上相遇 →](/blog/2026-12/silent-earth-2/) · [Octopus OS 全部实验目录](https://octopus-os.si/experiments/)
